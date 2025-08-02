@@ -1,0 +1,1 @@
+# lazyDevops_Terminal_project
